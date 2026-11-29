@@ -2,5 +2,3 @@ node_modules
 .git
 .env
 *.db
-bun.lock
-bun.lockb
